@@ -1,0 +1,3 @@
+[submodule "models/sarashina2.2-0.5b"]
+	path = models/sarashina2.2-0.5b
+	url = https://huggingface.co/sbintuitions/sarashina2.2-0.5b
